@@ -1,0 +1,80 @@
+{
+  "base": "MobileNetV2",
+  "unidades_densas": 128,
+  "tamanho_entrada": 128,
+  "pre_processamento": "RGB, redimensionamento bilinear para 128 x 128, valores de 0 a 255; normalização para [-1, 1] feita dentro do modelo",
+  "accuracy_teste": "90,82 % (999 de 1 100 imagens)",
+  "limiar_confianca": 0.65,
+  "classes": [
+    {
+      "indice": 0,
+      "id": "0008",
+      "nome": "Gerânio",
+      "cientifico": "Pelargonium zonale",
+      "familia": "Geraniaceae",
+      "descricao": "Planta ornamental de folhas arredondadas, muitas vezes com uma faixa escura em forma de ferradura, e flores vermelhas, cor-de-rosa ou brancas reunidas em cachos.",
+      "onde": "Originária da África do Sul. Em Portugal é sobretudo cultivada em vasos, varandas, muros e jardins; num percurso pedestre aparece quase sempre junto a casas.",
+      "floracao": "Da primavera ao outono (quase todo o ano em clima ameno).",
+      "comestivel": "nao",
+      "comestivel_texto": "Não é usada na alimentação.",
+      "cuidados": "Tóxica para cães, gatos e cavalos (vómitos, falta de apetite, irritação da pele). O contacto pode irritar peles sensíveis.",
+      "curiosidade": "Apesar do nome comum, pertence ao género Pelargonium. Os verdadeiros Geranium são outro género da mesma família."
+    },
+    {
+      "indice": 1,
+      "id": "0172",
+      "nome": "Alfazema",
+      "cientifico": "Lavandula angustifolia",
+      "familia": "Lamiaceae",
+      "descricao": "Pequeno arbusto aromático de folhas estreitas e acinzentadas, com espigas de flores lilases muito perfumadas.",
+      "onde": "Mediterrânica. Em Portugal esta espécie aparece sobretudo cultivada em jardins e campos; as alfazemas espontâneas da nossa flora são outras espécies, como o rosmaninho.",
+      "floracao": "Junho a agosto.",
+      "comestivel": "parte",
+      "comestivel_texto": "As flores usam-se em pequenas quantidades em chás, doces e culinária.",
+      "cuidados": "O óleo essencial não deve ser ingerido. Pode ser tóxica para cães e gatos se comida em quantidade.",
+      "curiosidade": "É muito procurada pelas abelhas e usada há séculos em perfumaria e para afastar traças da roupa."
+    },
+    {
+      "indice": 2,
+      "id": "0200",
+      "nome": "Papoila",
+      "cientifico": "Papaver rhoeas",
+      "familia": "Papaveraceae",
+      "descricao": "Planta anual de caule com pelos e flores de quatro pétalas finas, vermelho-vivo, muitas vezes com uma mancha negra na base.",
+      "onde": "Muito comum em Portugal: searas, bermas de estradas, terrenos remexidos e campos abandonados.",
+      "floracao": "Abril a julho.",
+      "comestivel": "parte",
+      "comestivel_texto": "As sementes são comestíveis (usadas em pão e bolos) e as pétalas usam-se tradicionalmente em xaropes.",
+      "cuidados": "O resto da planta contém alcaloides; comer grandes quantidades da planta já causou intoxicações graves (náuseas, confusão, convulsões). Não confundir com a papoila-dormideira (Papaver somniferum), de flores maiores, lilases ou brancas.",
+      "curiosidade": "É o símbolo da memória dos soldados mortos na Primeira Guerra Mundial."
+    },
+    {
+      "indice": 3,
+      "id": "0225",
+      "nome": "Trevo-branco",
+      "cientifico": "Trifolium repens",
+      "familia": "Fabaceae",
+      "descricao": "Planta rasteira com folhas de três folíolos, muitas vezes com uma marca clara em forma de V, e flores brancas reunidas em cabeças arredondadas.",
+      "onde": "Relvados, prados, bermas e caminhos; comum em toda a Europa, incluindo Portugal.",
+      "floracao": "Abril a outubro.",
+      "comestivel": "parte",
+      "comestivel_texto": "Flores e folhas jovens, em pequenas quantidades, de preferência cozinhadas ou em chá.",
+      "cuidados": "Muitas plantas produzem compostos que podem libertar cianeto; evitar comer com frequência ou em grande quantidade.",
+      "curiosidade": "Como leguminosa, enriquece o solo com azoto. O trevo de quatro folhas é uma variação rara."
+    },
+    {
+      "indice": 4,
+      "id": "0237",
+      "nome": "Morangueiro-silvestre",
+      "cientifico": "Fragaria vesca",
+      "familia": "Rosaceae",
+      "descricao": "Planta pequena com folhas de três folíolos dentados, flores brancas de cinco pétalas e morangos pequenos, vermelhos e muito perfumados.",
+      "onde": "Espontânea em Portugal: orlas de bosques, clareiras, taludes húmidos e margens de caminhos.",
+      "floracao": "Floresce entre a primavera e o início do verão; frutos sobretudo de maio a julho.",
+      "comestivel": "sim",
+      "comestivel_texto": "Os frutos maduros são comestíveis e muito saborosos; as folhas usam-se em chá.",
+      "cuidados": "Confirma que as flores são brancas: o morangueiro-falso (Potentilla indica) tem flores amarelas e frutos sem sabor. Lava bem os frutos apanhados junto a caminhos.",
+      "curiosidade": "Era o morango mais comum nas mesas europeias antes de surgir o morango de jardim moderno, no século XVIII."
+    }
+  ]
+}

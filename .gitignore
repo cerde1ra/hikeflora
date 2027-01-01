@@ -1,0 +1,10 @@
+# Fotografias (não incluídas: ver README)
+dataset/
+**/dataset/
+
+# Python e sistema
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+~$*
